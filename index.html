@@ -1,0 +1,1135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Rent comfortable and reliable cars in Kigali, Rwanda with Muktar Car Rentals. Browse vehicles, check daily prices and book through WhatsApp.">
+  <meta name="theme-color" content="#0b1220">
+  <title>Muktar Car Rentals | Premium Car Rental in Kigali, Rwanda</title>
+
+  <style>
+    :root {
+      --bg: #08111f;
+      --panel: #111d2e;
+      --panel2: #16253a;
+      --gold: #f4bd50;
+      --gold2: #ffda83;
+      --text: #f5f7fb;
+      --muted: #aebbd0;
+      --line: rgba(255,255,255,.1);
+      --green: #25d366;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Inter, Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button, input, select { font: inherit; }
+    button, a.btn { cursor: pointer; }
+
+    .topbar {
+      background: #050b14;
+      border-bottom: 1px solid var(--line);
+      padding: 9px 5%;
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      color: var(--muted);
+      font-size: .88rem;
+    }
+
+    .topbar a { color: var(--gold2); }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(8,17,31,.94);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav {
+      max-width: 1200px;
+      margin: auto;
+      padding: 14px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      font-weight: 850;
+      letter-spacing: .2px;
+    }
+
+    .logo {
+      width: 43px;
+      height: 43px;
+      border-radius: 13px;
+      background: linear-gradient(135deg,var(--gold2),#b77913);
+      color: #101827;
+      display: grid;
+      place-items: center;
+      font-weight: 950;
+      font-size: 1.05rem;
+    }
+
+    .brand small {
+      display: block;
+      color: var(--muted);
+      font-size: .7rem;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      font-weight: 600;
+    }
+
+    nav {
+      display: flex;
+      gap: 24px;
+      align-items: center;
+      color: #dbe3ef;
+      font-size: .94rem;
+    }
+
+    nav a:hover { color: var(--gold); }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 18px;
+      border-radius: 12px;
+      background: var(--gold);
+      color: #111827;
+      font-weight: 800;
+      border: 0;
+      transition: .2s;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      background: var(--gold2);
+    }
+
+    .btn.outline {
+      background: transparent;
+      border: 1px solid var(--line);
+      color: var(--text);
+    }
+
+    .btn.green {
+      background: var(--green);
+      color: #06210f;
+    }
+
+    .hero {
+      max-width: 1200px;
+      margin: auto;
+      padding: 76px 22px 55px;
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 42px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      gap: 9px;
+      align-items: center;
+      color: var(--gold2);
+      font-size: .82rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-weight: 800;
+    }
+
+    .eyebrow:before {
+      content: "";
+      height: 2px;
+      width: 28px;
+      background: var(--gold);
+    }
+
+    h1 {
+      font-size: clamp(2.5rem,5.3vw,4.7rem);
+      line-height: 1.05;
+      letter-spacing: -2px;
+      margin: 18px 0;
+    }
+
+    h1 span { color: var(--gold); }
+
+    .hero p {
+      max-width: 600px;
+      color: var(--muted);
+      font-size: 1.08rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin: 27px 0;
+    }
+
+    .trust {
+      display: flex;
+      gap: 22px;
+      flex-wrap: wrap;
+      color: var(--muted);
+      font-size: .9rem;
+    }
+
+    .trust strong { color: white; }
+
+    .hero-art {
+      min-height: 350px;
+      border-radius: 28px;
+      border: 1px solid var(--line);
+      background:
+        radial-gradient(circle at 65% 40%,rgba(244,189,80,.22),transparent 32%),
+        linear-gradient(145deg,#20344b,#0d1726 70%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+      padding: 24px;
+    }
+
+    .hero-art img {
+      width: 100%;
+      max-width: 560px;
+      filter: drop-shadow(0 25px 25px rgba(0,0,0,.5));
+      border-radius: 18px;
+      object-fit: cover;
+      aspect-ratio: 4/3;
+    }
+
+    .float-tag {
+      position: absolute;
+      left: 22px;
+      bottom: 22px;
+      background: rgba(5,12,21,.85);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 12px 16px;
+      font-size: .9rem;
+    }
+
+    .float-tag strong {
+      display: block;
+      color: var(--gold2);
+      font-size: 1.1rem;
+    }
+
+    .stats {
+      max-width: 1156px;
+      margin: 0 auto 35px;
+      padding: 0 22px;
+      display: grid;
+      grid-template-columns: repeat(4,1fr);
+      gap: 12px;
+    }
+
+    .stat {
+      padding: 18px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 15px;
+    }
+
+    .stat strong {
+      display: block;
+      font-size: 1.45rem;
+      color: var(--gold2);
+    }
+
+    .stat span {
+      color: var(--muted);
+      font-size: .86rem;
+    }
+
+    section { scroll-margin-top: 90px; }
+
+    .section {
+      max-width: 1200px;
+      margin: auto;
+      padding: 55px 22px;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 20px;
+      margin-bottom: 25px;
+    }
+
+    .section-head h2 {
+      font-size: clamp(1.8rem,3vw,2.6rem);
+      line-height: 1.1;
+      margin: 8px 0;
+    }
+
+    .section-head p {
+      margin: 0;
+      color: var(--muted);
+      max-width: 550px;
+    }
+
+    .filters {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 22px;
+    }
+
+    .filters input,
+    .filters select,
+    .form-control {
+      background: #0c1727;
+      border: 1px solid var(--line);
+      border-radius: 11px;
+      padding: 12px 14px;
+      color: var(--text);
+      outline: none;
+    }
+
+    .filters input { flex: 1; min-width: 190px; }
+    .filters select { min-width: 150px; }
+
+    .filters input:focus,
+    .filters select:focus,
+    .form-control:focus {
+      border-color: var(--gold);
+    }
+
+    .car-grid {
+      display: grid;
+      grid-template-columns: repeat(3,minmax(0,1fr));
+      gap: 18px;
+    }
+
+    .car-card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      overflow: hidden;
+      transition: .22s;
+    }
+
+    .car-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(244,189,80,.55);
+    }
+
+    .car-image {
+      height: 185px;
+      position: relative;
+      background: linear-gradient(135deg,#26394e,#0c1727);
+      overflow: hidden;
+    }
+
+    .car-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .car-image:after {
+      content: "";
+      position: absolute;
+      inset: 40% 0 0;
+      background: linear-gradient(transparent,rgba(5,10,18,.35));
+      pointer-events: none;
+    }
+
+    .car-status {
+      position: absolute;
+      z-index: 1;
+      top: 12px;
+      left: 12px;
+      background: var(--gold);
+      color: #17202c;
+      padding: 5px 9px;
+      border-radius: 7px;
+      font-size: .72rem;
+      font-weight: 900;
+      text-transform: uppercase;
+    }
+
+    .car-status.booked {
+      background: #e77b78;
+      color: #2b0b0b;
+    }
+
+    .car-info { padding: 17px; }
+
+    .car-info h3 {
+      font-size: 1.08rem;
+      margin: 0 0 7px;
+    }
+
+    .car-meta {
+      display: flex;
+      gap: 12px;
+      color: var(--muted);
+      font-size: .82rem;
+      margin-bottom: 15px;
+    }
+
+    .price-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      border-top: 1px solid var(--line);
+      padding-top: 14px;
+    }
+
+    .price {
+      font-size: 1.15rem;
+      font-weight: 900;
+      color: var(--gold2);
+    }
+
+    .price small {
+      font-size: .75rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .small-btn {
+      border: 0;
+      border-radius: 9px;
+      background: var(--gold);
+      color: #101827;
+      font-weight: 800;
+      padding: 9px 12px;
+    }
+
+    .empty {
+      display: none;
+      text-align: center;
+      color: var(--muted);
+      padding: 30px;
+    }
+
+    .about-grid,
+    .booking-grid,
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      align-items: stretch;
+    }
+
+    .feature-panel,
+    .form-panel,
+    .payment-panel,
+    .contact-panel {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 27px;
+    }
+
+    .feature-list {
+      display: grid;
+      gap: 16px;
+      margin-top: 25px;
+    }
+
+    .feature { display: flex; gap: 13px; }
+
+    .feature-icon {
+      flex: 0 0 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: rgba(244,189,80,.14);
+      display: grid;
+      place-items: center;
+      color: var(--gold2);
+      font-size: 1.2rem;
+    }
+
+    .feature strong { display: block; }
+
+    .feature span {
+      color: var(--muted);
+      font-size: .9rem;
+    }
+
+    .booking-grid { grid-template-columns: 1.05fr .95fr; }
+
+    .form-panel h3,
+    .payment-panel h3,
+    .contact-panel h3 {
+      margin: 0 0 6px;
+      font-size: 1.45rem;
+    }
+
+    .subtext {
+      color: var(--muted);
+      margin: 0 0 20px;
+      font-size: .93rem;
+    }
+
+    .booking-form {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+
+    .field { display: grid; gap: 6px; }
+    .field.full { grid-column: 1/-1; }
+
+    .field label {
+      font-size: .85rem;
+      color: #dbe3ef;
+    }
+
+    .form-control { width: 100%; }
+    .form-control option { background: #0c1727; }
+
+    .form-actions {
+      grid-column: 1/-1;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 5px;
+    }
+
+    .notice {
+      font-size: .8rem;
+      color: var(--muted);
+      margin: 14px 0 0;
+    }
+
+    .money-card {
+      padding: 17px;
+      border-radius: 15px;
+      background: #0c1727;
+      border: 1px solid var(--line);
+      margin-top: 13px;
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      align-items: center;
+    }
+
+    .money-card strong {
+      display: block;
+      font-size: 1.15rem;
+    }
+
+    .money-card span {
+      color: var(--muted);
+      font-size: .85rem;
+    }
+
+    .copy-btn {
+      background: transparent;
+      border: 1px solid var(--line);
+      color: var(--gold2);
+      padding: 8px 10px;
+      border-radius: 9px;
+    }
+
+    .contact-lines {
+      display: grid;
+      gap: 14px;
+      margin-top: 20px;
+    }
+
+    .contact-line {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+    }
+
+    .contact-line .ico {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: #0c1727;
+      display: grid;
+      place-items: center;
+    }
+
+    .contact-line span {
+      display: block;
+      color: var(--muted);
+      font-size: .82rem;
+    }
+
+    .contact-line strong { overflow-wrap: anywhere; }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 25px 22px;
+      color: var(--muted);
+      font-size: .88rem;
+    }
+
+    .footer-inner {
+      max-width: 1156px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .footer-inner strong { color: white; }
+
+    .whatsapp-float {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 30;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: var(--green);
+      color: #05200d;
+      display: grid;
+      place-items: center;
+      font-size: 1.55rem;
+      box-shadow: 0 8px 25px #0006;
+      font-weight: 900;
+    }
+
+    .welcome {
+      position: fixed;
+      inset: 0;
+      background: rgba(3,8,15,.88);
+      backdrop-filter: blur(7px);
+      z-index: 100;
+      display: grid;
+      place-items: center;
+      padding: 20px;
+    }
+
+    .welcome.hidden { display: none; }
+
+    .welcome-box {
+      width: min(440px,100%);
+      padding: 30px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      text-align: center;
+      box-shadow: 0 25px 80px #0008;
+    }
+
+    .welcome-box .logo { margin: 0 auto 15px; }
+    .welcome-box h2 { margin: 0 0 6px; }
+
+    .welcome-box p {
+      color: var(--muted);
+      margin: 0 0 20px;
+    }
+
+    .welcome-box input {
+      width: 100%;
+      margin-bottom: 12px;
+    }
+
+    .welcome-box button { width: 100%; }
+
+    @media(max-width:900px) {
+      nav { gap: 13px; }
+      .hero { grid-template-columns: 1fr; padding-top: 50px; }
+      .hero-art { min-height: 280px; }
+      .car-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+      .about-grid,
+      .booking-grid,
+      .contact-grid { grid-template-columns: 1fr; }
+      .stats { grid-template-columns: repeat(2,1fr); }
+    }
+
+    @media(max-width:620px) {
+      .topbar { justify-content: center; text-align: center; }
+      .nav { padding: 12px 16px; flex-wrap: wrap; }
+      .nav .btn { padding: 9px 12px; }
+      nav {
+        width: 100%;
+        justify-content: space-between;
+        order: 3;
+        font-size: .85rem;
+      }
+      .hero { padding: 42px 17px 35px; gap: 25px; }
+      h1 { letter-spacing: -1.2px; }
+      .hero-art { min-height: 225px; padding: 12px; }
+      .stats { padding: 0 17px; }
+      .section { padding: 42px 17px; }
+      .section-head { align-items: start; flex-direction: column; }
+      .car-grid { grid-template-columns: 1fr; }
+      .car-image { height: 210px; }
+      .booking-form { grid-template-columns: 1fr; }
+      .field.full, .form-actions { grid-column: auto; }
+      .feature-panel,
+      .form-panel,
+      .payment-panel,
+      .contact-panel { padding: 20px; }
+      .money-card { align-items: flex-start; }
+      .footer-inner { flex-direction: column; }
+      .whatsapp-float {
+        width: 52px;
+        height: 52px;
+        right: 14px;
+        bottom: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    <span>📍 Kigali, Rwanda · Reliable rides, comfortable journeys</span>
+    <span>Call/WhatsApp: <a href="https://wa.me/250791678482">+250 791 678 482</a></span>
+  </div>
+
+  <header>
+    <div class="nav">
+      <a class="brand" href="#home">
+        <span class="logo">MR</span>
+        <span>MUKTAR CAR RENTALS
+          <small>Premium rides in Rwanda</small>
+        </span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#cars">Cars</a>
+        <a href="#payments">Payments</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn" href="#booking">Book a car ↗</a>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div>
+        <div class="eyebrow">Your journey starts here</div>
+        <h1>Drive with comfort.<br>
+          <span>Drive with confidence.</span>
+        </h1>
+        <p>Explore our collection of cars for business, leisure and special occasions. Muktar Car Rentals makes booking a ride in Kigali simple, fast and reliable.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#cars">Explore our cars →</a>
+          <a class="btn outline" href="#booking">Make a booking</a>
+        </div>
+        <div class="trust">
+          <span>✓ <strong>Simple booking</strong></span>
+          <span>✓ <strong>Clear daily prices</strong></span>
+          <span>✓ <strong>WhatsApp support</strong></span>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=85" alt="Premium car on the road" onerror="this.style.display='none'">
+        <div class="float-tag">
+          <strong></strong>
+          Comfort for every journey
+        </div>
+      </div>
+    </section>
+
+    <div class="stats">
+      <div class="stat"><strong>20+</strong><span>Vehicle options</span></div>
+      <div class="stat"><strong>Kigali</strong><span>Based in Rwanda</span></div>
+      <div class="stat"><strong>Daily</strong><span>Flexible rental periods</span></div>
+      <div class="stat"><strong>WhatsApp</strong><span>Quick booking enquiries</span></div>
+    </div>
+
+    <section class="section" id="cars">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Our fleet</div>
+          <h2>Available cars for rent</h2>
+          <p>Choose a vehicle that suits your trip. Prices shown are per day unless otherwise noted; confirm availability before paying.</p>
+        </div>
+      </div>
+      <div class="filters">
+        <input id="searchCar" type="search" placeholder="Search by car name…" aria-label="Search cars">
+        <select id="priceFilter" aria-label="Filter by price">
+          <option value="all">All daily prices</option>
+          <option value="under50">Under 50,000 RWF</option>
+          <option value="50to70">50,000–70,000 RWF</option>
+          <option value="over70">Over 70,000 RWF</option>
+        </select>
+        <select id="availabilityFilter" aria-label="Filter availability">
+          <option value="all">All vehicles</option>
+          <option value="available">Available only</option>
+          <option value="booked">Booked only</option>
+        </select>
+      </div>
+      <div class="car-grid" id="carGrid"></div>
+      <div class="empty" id="emptyMessage">No cars match your search. Try another name or price range.</div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="about-grid">
+        <div class="feature-panel">
+          <div class="eyebrow">About us</div>
+          <h2>Make every journey a good one.</h2>
+          <p style="color:var(--muted)">At Muktar Car Rentals, we are passionate about making your travel experience smooth, comfortable and stress-free. Whether you need a car for business, leisure or a special occasion, we aim to offer convenience, quality and friendly service.</p>
+          <div class="feature-list">
+            <div class="feature">
+              <div class="feature-icon">🚘</div>
+              <div><strong>A range of vehicles</strong><span>From everyday cars to spacious SUVs and premium models.</span></div>
+            </div>
+            <div class="feature">
+              <div class="feature-icon">📲</div>
+              <div><strong>Easy enquiries</strong><span>Send your preferred car and dates directly to our WhatsApp.</span></div>
+            </div>
+            <div class="feature">
+              <div class="feature-icon">🤝</div>
+              <div><strong>Personal service</strong><span>We help you confirm the details before your booking.</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="feature-panel" style="background:radial-gradient(circle at top right,rgba(244,189,80,.14),transparent 45%),var(--panel)">
+          <div class="eyebrow">How it works</div>
+          <h2>Book in three simple steps.</h2>
+          <div class="feature-list">
+            <div class="feature">
+              <div class="feature-icon">1</div>
+              <div><strong>Choose your car</strong><span>Browse the fleet and select the vehicle you want.</span></div>
+            </div>
+            <div class="feature">
+              <div class="feature-icon">2</div>
+              <div><strong>Send your dates</strong><span>Complete the booking form with your contact details.</span></div>
+            </div>
+            <div class="feature">
+              <div class="feature-icon">3</div>
+              <div><strong>Confirm with our team</strong><span>We will confirm availability, terms and payment details with you.</span></div>
+            </div>
+          </div>
+          <a class="btn" style="margin-top:26px" href="#booking">Start a booking →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="booking">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Reservations</div>
+          <h2>Book your car</h2>
+          <p>Fill in your details and the booking request will open in WhatsApp for you to send.</p>
+        </div>
+      </div>
+
+      <div class="booking-grid">
+        <div class="form-panel">
+          <h3>Booking request</h3>
+          <p class="subtext">Submitting this form sends a message to our team. Your booking is not confirmed until we reply.</p>
+          <form id="bookingForm" class="booking-form">
+            <div class="field full">
+              <label for="customerName">Your name *</label>
+              <input class="form-control" id="customerName" name="name" required placeholder="Enter your full name">
+            </div>
+            <div class="field">
+              <label for="carSelect">Choose a car *</label>
+              <select class="form-control" id="carSelect" required>
+                <option value="">Select a vehicle</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="phone">Phone / WhatsApp *</label>
+              <input class="form-control" id="phone" type="tel" required placeholder="+250…">
+            </div>
+            <div class="field">
+              <label for="pickupDate">Pickup date *</label>
+              <input class="form-control" id="pickupDate" type="date" required>
+            </div>
+            <div class="field">
+              <label for="returnDate">Return date *</label>
+              <input class="form-control" id="returnDate" type="date" required>
+            </div>
+            <div class="field full">
+              <label for="notes">Extra details (optional)</label>
+              <input class="form-control" id="notes" placeholder="Pickup area, trip details, questions…">
+            </div>
+            <div class="form-actions">
+              <button class="btn" type="submit">Send booking on WhatsApp ↗</button>
+            </div>
+          </form>
+          <p class="notice">Please confirm the final price, vehicle availability, rental terms and any deposit directly with Muktar Car Rentals.</p>
+        </div>
+
+        <div class="payment-panel" id="payments">
+          <div class="eyebrow">Payment information</div>
+          <h3>Mobile money payments</h3>
+          <p class="subtext">Use the details below only after confirming your booking with us. Send your payment screenshot on WhatsApp.</p>
+          <div class="money-card">
+            <div><span>MTN Mobile Money</span><strong>0791 678 482</strong></div>
+            <button class="copy-btn" type="button" data-copy="0791678482">Copy number</button>
+          </div>
+          <div class="money-card">
+            <div><span>Airtel Money</span><strong>0734 601 633</strong></div>
+            <button class="copy-btn" type="button" data-copy="0734601633">Copy number</button>
+          </div>
+          <p class="notice">Safety reminder: always verify the recipient name and amount before confirming a transfer.</p>
+          <a class="btn green" style="margin-top:18px;width:100%" href="https://wa.me/250791678482?text=Hello%20Muktar%20Car%20Rentals%2C%20I%20would%20like%20to%20confirm%20payment%20details." target="_blank" rel="noopener">Confirm payment details on WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="contact-grid">
+        <div class="contact-panel">
+          <div class="eyebrow">Get in touch</div>
+          <h2>Let’s plan your next ride.</h2>
+          <p style="color:var(--muted)">Contact us with questions about the cars, prices, availability or rental terms.</p>
+          <div class="contact-lines">
+            <a class="contact-line" href="tel:+250791678482">
+              <div class="ico">📞</div><div><span>Phone / MTN</span><strong>+250 791 678 482</strong></div>
+            </a>
+            <a class="contact-line" href="tel:+250734601633">
+              <div class="ico">📱</div><div><span>Airtel</span><strong>+250 734 601 633</strong></div>
+            </a>
+            <a class="contact-line" href="mailto:muktarmuhamed250@gmail.com">
+              <div class="ico">✉️</div><div><span>Email</span><strong>muktarmuhamed250@gmail.com</strong></div>
+            </a>
+            <a class="contact-line" href="https://www.instagram.com/5muktar5/" target="_blank" rel="noopener">
+              <div class="ico">📸</div><div><span>Instagram</span><strong>@5muktar5</strong></div>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-panel" style="background:linear-gradient(145deg,#1a2c40,#0d1726)">
+          <div class="eyebrow">Ready when you are</div>
+          <h2 style="font-size:2.3rem">Your journey begins here.</h2>
+          <p style="color:var(--muted)">Tell us where you want to go, when you need the car and which vehicle you prefer. We’ll help you take the next step.</p>
+          <a class="btn green" href="https://wa.me/250791678482?text=Hello%20Muktar%20Car%20Rentals%2C%20I%20would%20like%20to%20enquire%20about%20renting%20a%20car." target="_blank" rel="noopener">Chat on WhatsApp ↗</a>
+          <p class="notice">Instagram messages are also welcome.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <span>© <span id="year"></span> <strong>Muktar Car Rentals</strong>. All rights reserved.</span>
+      <span>Kigali, Rwanda · Drive with comfort. Drive with confidence.</span>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/250791678482" target="_blank" rel="noopener" aria-label="Chat with Muktar Car Rentals on WhatsApp">✆</a>
+
+  <div class="welcome" id="welcome">
+    <div class="welcome-box">
+      <div class="logo">MR</div>
+      <h2> Car Rentals</h2>
+      <p>Enter your name to personalise your visit, or continue without it.</p>
+      <form id="welcomeForm">
+        <input class="form-control" id="visitorName" placeholder="Your name (optional)" aria-label="Your name">
+        <button class="btn" type="submit">Enter website →</button>
+      </form>
+      <button class="btn outline" style="width:100%;margin-top:10px" id="skipWelcome" type="button">Continue as guest</button>
+    </div>
+  </div>
+<script>
+  // Edit this list to change car names, prices, availability and images.
+  const cars = [
+{name:"KIA K5",price:50000,image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQNm5EGdhPpbNFQcVHGkL1YSvsL7K6OxwTHaTp1uRtEg&s=10"},
+{name:"KIA SORENTO",price:55000,image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtdYxoFxtVU9PjwYGPVmDqLyY6BLTTr-Yyl68lxIQRp804nIpX7pRYyezo&s=10"},
+{name:"LAND CRUISER",price:150000,image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3jOk0UU10BcebeI6ljzBg97irExsJfxmLt3e44rv7jw&s=10"},
+{name:"PRIUS",price:40000,image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjf4GTJ7FCfRZg-HkCRpYGgzSESM46U_0wLzeAUQiwiw&s=10"},
+{name:"HYUNDAI TUCSON",price:55000,image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfseX5-KwEEz-A2YWyKrnQdSQEWeHco9-zfAO2vN908vRVSuFyBUzx-cy5&s=10"},
+{name:"NOAH VAN",price:80000,image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqX64dOyBMqvysKYPCedzZ1Patjg500aqAumOsUJi_pg&s=10"},
+{name:"HYUNDAI SONATA",price:45000,image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqvmzM5OzLcxUjDP5j_sS4FN5BhWiq4xjPmZCypTahaA&s=10"},
+{name:"RAVA 4 HYBRID",price:55000,image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8VAjhkqLGmsrciKX2iJB0BY8PawPwzpji_8c3ODv5iQ&s=10"},
+{name:"KIA K7",price:70000,image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3Gkf151hZGh7t29weEBJpe0SkAxe9s4YvYi8BvFu_5A&s=10"},
+{name:"Toyota Altis",price:30000,image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6mYR2Kz-2SfTtavzB9ukRfBy-5iFd1nYPGP3H6UHz3g&s=10"},
+  ];
+
+  const grid = document.getElementById("carGrid");
+  const search = document.getElementById("searchCar");
+  const priceFilter = document.getElementById("priceFilter");
+  const availabilityFilter = document.getElementById("availabilityFilter");
+  const carSelect = document.getElementById("carSelect");
+
+  const fmt = n => new Intl.NumberFormat("en-RW").format(n) + " RWF";
+
+  function renderCars() {
+    const q = search.value.trim().toLowerCase();
+    const pf = priceFilter.value;
+    const af = availabilityFilter.value;
+
+    const filtered = cars.filter(c => {
+      const matchName = c.name.toLowerCase().includes(q);
+
+      const matchPrice =
+        pf === "all" ||
+        (pf === "under50" && c.price < 50000) ||
+        (pf === "50to70" && c.price >= 50000 && c.price <= 70000) ||
+        (pf === "over70" && c.price > 70000);
+
+      const matchAvailability =
+        af === "all" ||
+        (af === "booked" && c.booked) ||
+        (af === "available" && !c.booked);
+
+      return matchName && matchPrice && matchAvailability;
+    });
+
+    grid.innerHTML = filtered.map(c => `
+      <article class="car-card">
+        <div class="car-image">
+          <img src="${c.image}" alt="${c.name}" loading="lazy"
+               onerror="this.style.display='none'">
+          <span class="car-status ${c.booked ? 'booked' : ''}">
+            ${c.booked ? 'Booked' : 'Enquire now'}
+          </span>
+        </div>
+        <div class="car-info">
+          <h3>${c.name}</h3>
+          <div class="car-meta">
+            <span>🚘 Car rental</span>
+            <span>📍 Kigali</span>
+          </div>
+          <div class="price-row">
+            <div class="price">${fmt(c.price)} <small>/ day</small></div>
+            <button class="small-btn" type="button"
+                    data-car="${c.name}"
+                    ${c.booked ? 'disabled title="Currently marked as booked"' : ''}>
+              Book now
+            </button>
+          </div>
+        </div>
+      </article>
+    `).join("");
+
+    document.getElementById("emptyMessage").style.display =
+      filtered.length ? "none" : "block";
+
+    grid.querySelectorAll("[data-car]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        carSelect.value = btn.dataset.car;
+        document.getElementById("booking").scrollIntoView({
+          behavior: "smooth"
+        });
+      });
+    });
+  }
+
+  // Add cars to the booking dropdown.
+  cars.forEach(c => {
+    const o = document.createElement("option");
+    o.value = c.name;
+    o.textContent = `${c.name} — ${fmt(c.price)}/day${c.booked ? " (booked)" : ""}`;
+    if (c.booked) o.disabled = true;
+    carSelect.appendChild(o);
+  });
+
+  [search, priceFilter, availabilityFilter].forEach(el => {
+    el.addEventListener("input", renderCars);
+  });
+
+  renderCars();
+
+  // Automatic copyright year.
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  // Welcome screen.
+  document.getElementById("welcomeForm").addEventListener("submit", e => {
+    e.preventDefault();
+    document.getElementById("welcome").classList.add("hidden");
+  });
+
+  document.getElementById("skipWelcome").addEventListener("click", () => {
+    document.getElementById("welcome").classList.add("hidden");
+  });
+
+  // Copy mobile money numbers.
+  document.querySelectorAll("[data-copy]").forEach(btn => {
+    btn.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(btn.dataset.copy);
+        btn.textContent = "Copied!";
+        setTimeout(() => btn.textContent = "Copy number", 1500);
+      } catch (e) {
+        alert("Number: " + btn.dataset.copy);
+      }
+    });
+  });
+
+  // Prevent selecting dates in the past.
+  const today = new Date();
+  const localDate = new Date(
+    today.getTime() - today.getTimezoneOffset() * 60000
+  ).toISOString().slice(0, 10);
+
+  document.getElementById("pickupDate").min = localDate;
+  document.getElementById("returnDate").min = localDate;
+
+  document.getElementById("pickupDate").addEventListener("change", e => {
+    document.getElementById("returnDate").min = e.target.value;
+
+    if (document.getElementById("returnDate").value < e.target.value) {
+      document.getElementById("returnDate").value = e.target.value;
+    }
+  });
+
+  // Booking form: prepare a WhatsApp message.
+  document.getElementById("bookingForm").addEventListener("submit", e => {
+    e.preventDefault();
+
+    const name = document.getElementById("customerName").value.trim();
+    const car = carSelect.value;
+    const phone = document.getElementById("phone").value.trim();
+    const pickup = document.getElementById("pickupDate").value;
+    const ret = document.getElementById("returnDate").value;
+    const notes = document.getElementById("notes").value.trim();
+
+    if (!name || !car || !phone || !pickup || !ret) {
+      alert("Please complete all required fields.");
+      return;
+    }
+
+    if (ret < pickup) {
+      alert("Return date must be on or after pickup date.");
+      return;
+    }
+
+    const msg =
+      `Hello Muktar Car Rentals, I would like to request a booking.\n\n` +
+      `Name: ${name}\n` +
+      `Car: ${car}\n` +
+      `Phone: ${phone}\n` +
+      `Pickup date: ${pickup}\n` +
+      `Return date: ${ret}\n` +
+      `Extra details: ${notes || "None"}\n\n` +
+      `Please confirm availability, total price and rental terms.`;
+
+    window.open(
+      "https://wa.me/250791678482?text=" + encodeURIComponent(msg),
+      "_blank",
+      "noopener"
+    );
+  });
+</script>
+
+</body>
+</html>
